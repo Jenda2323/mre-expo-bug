@@ -24,6 +24,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d287b272-26c9-43d2-9861-35b3ad559d39"
+      }
+    },
+    "owner": "robinlassak"
   }
 }
